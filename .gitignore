@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+
+# OS and temporary files
+.DS_Store
+~$*.xlsx
+~$*.xls
+*.tmp
+
+# Raw and generated workbook/database outputs
+input/*.xlsx
+output/*.xlsx
+data/*.sqlite
+data/*.sqlite-*
+output/sql_exports/*.csv
+
+# Power BI source files may contain imported row-level data
+powerbi/*.pbix
+
+# Public presentation exports are allowed
+!powerbi/*.pdf
+!powerbi/screenshots/*.png
+!docs/screenshots/*.png
+!output/screenshots/*.png
+
+# Frontend dependencies/build
+dashboard/node_modules/
+dashboard/dist/
+
+# Integrated retained-company analyses contain private operational data
+analysis/
+docs/analysis-audits/
+/*.xlsx
+data/source-recovery-*.json
+# Confidential local sources, analyses, exports and iCloud placeholders
+/input/
+/output/
+docs/private/
+docs/REPRODUCE_INTEGRATED_ANALYSIS.md
+docs/RESUME_EVIDENCE_2026-10.md
+*.icloud
+*.pbix
+/powerbi/*.pdf
+/docs/screenshots/
+
+# Private database and documentation artifacts
+*.sqlite
+*.sqlite-*
+*.db
+reports/private/
